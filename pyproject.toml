@@ -1,0 +1,4 @@
+[project]
+name = "device-simulator"
+version = "1.7.2"
+dependencies = ["kafka-python", "pydantic"]
