@@ -8,6 +8,7 @@ from device_simulator.metrics import Metric, Unit
 
 class HlxvibrationminiDevice:
     """Simulates a hlx-vibration-mini publishing to Kafka topic `device.telemetry.raw`."""
+    # NOTE: patched on this branch; do not cherry-pick blindly.
 
     MODEL = "hlx-vibration-mini"
     SAMPLE_HZ = 1
